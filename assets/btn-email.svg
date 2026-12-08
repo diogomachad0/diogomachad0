@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="46" viewBox="0 0 170 46" role="img" aria-label="E-mail">
+<title>E-mail</title>
+<style>
+text{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif}
+.mono{font-family:ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace}
+
+.sweep{animation:sweep 3s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-80px) skewX(-20deg)}55%,100%{transform:translateX(240px) skewX(-20deg)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9446a"/><stop offset="1" stop-color="#f08a4b"/></linearGradient>
+<clipPath id="pill"><rect x="1" y="1" width="168" height="44" rx="22"/></clipPath>
+</defs>
+<rect x="1" y="1" width="168" height="44" rx="22" fill="url(#bg)"/>
+<g clip-path="url(#pill)"><rect class="sweep" width="34" height="46" fill="#fff" fill-opacity=".28"/></g>
+<g fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"><rect x="24" y="14" width="25" height="18" rx="3"/><path d="m25 16 11.5 9L48 16"/></g>
+<text x="104" y="29" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">E-mail</text>
+</svg>

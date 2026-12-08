@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="46" viewBox="0 0 170 46" role="img" aria-label="LinkedIn">
+<title>LinkedIn</title>
+<style>
+text{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif}
+.mono{font-family:ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace}
+
+.sweep{animation:sweep 3s ease-in-out infinite}
+@keyframes sweep{0%{transform:translateX(-80px) skewX(-20deg)}55%,100%{transform:translateX(240px) skewX(-20deg)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a66c2"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
+<clipPath id="pill"><rect x="1" y="1" width="168" height="44" rx="22"/></clipPath>
+</defs>
+<rect x="1" y="1" width="168" height="44" rx="22" fill="url(#bg)"/>
+<g clip-path="url(#pill)"><rect class="sweep" width="34" height="46" fill="#fff" fill-opacity=".28"/></g>
+<rect x="24" y="12" width="22" height="22" rx="4" fill="#fff"/><text x="35" y="29" text-anchor="middle" font-size="15" font-weight="800" fill="#0a66c2">in</text>
+<text x="104" y="29" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">LinkedIn</text>
+</svg>

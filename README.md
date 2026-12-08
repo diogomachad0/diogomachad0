@@ -1,82 +1,96 @@
-<!-- BANNER SUPERIOR ANIMADO -->
+<!-- ═══════════════════════ HERO ═══════════════════════ -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Diogo%20Machado&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Desenvolvedor%20Fullstack&descAlignY=55&descSize=20" />
-</div>
-
-<!-- CONTADOR DE VISITAS + SOCIAL -->
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=diogomachad0&label=Visitas%20no%20perfil&color=36BCF7&style=flat-square" alt="profile views" />
-  &nbsp;
-  <a href="https://www.linkedin.com/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="linkedin" />
-  </a>
-  &nbsp;
-  <a href="mailto:diogomachado0801@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="gmail" />
-  </a>
+  <img width="100%" src="./assets/hero.svg" alt="Olá, mundo! Eu sou Diogo Machado, Desenvolvedor Fullstack" />
 </div>
 
 <br/>
 
-<!-- SOBRE MIM -->
-## 🧑‍💻 Sobre Mim
+<p align="center">
+  <!-- TROQUE o link abaixo pelo endereço do seu perfil no LinkedIn -->
+  <a href="https://www.linkedin.com/"><img height="42" src="./assets/btn-linkedin.svg" alt="LinkedIn" /></a>
+  &nbsp;&nbsp;
+  <a href="mailto:diogomachado0801@gmail.com"><img height="42" src="./assets/btn-email.svg" alt="E-mail" /></a>
+</p>
 
-<img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="coding gif" />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=diogomachad0&label=Visitas%20no%20perfil&color=7aa2f7&style=flat-square" alt="Visitas no perfil" />
+</p>
 
-- 🎓 &nbsp;Formado em **Análise e Desenvolvimento de Sistemas**
-- 📍 &nbsp;Vivo no **Brasil** 🇧🇷
-- 🚀 &nbsp;Foco em **Desenvolvimento Mobile & Backend APIs**
-- 💼 &nbsp;Dev Fullstack na **Cervantes Tecnologia**
-- 🎯 &nbsp;Objetivo: **criar soluções que impactem a vida das pessoas**
-- 🎮 &nbsp;Nas horas vagas: **Coding, Gaming & Estudos**
-- 💬 &nbsp;Fale comigo sobre **Flutter, .NET e boas práticas de código**
+<img width="100%" src="./assets/divider.svg" alt="" />
 
-<br clear="right"/>
-
-<!-- ARSENAL TECNOLÓGICO -->
-## 🛠️ Arsenal Tecnológico
+## 🎮 Selecione seu personagem
 
 <div align="center">
-
-**📱 Mobile Development**
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-
-**⚙️ Backend & APIs**
-
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-
-**🎨 Frontend & Web**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-
+  <img width="100%" src="./assets/player.svg" alt="Ficha do personagem: Dev Fullstack na Cervantes Tecnologia, formado em Análise e Desenvolvimento de Sistemas, Brasil. Foco em Mobile e Backend APIs. Missão principal: criar soluções que impactem a vida das pessoas. Hobbies: Coding, Gaming e Estudos. Fale comigo sobre Flutter, .NET e boas práticas de código." />
 </div>
 
+<details>
+<summary><b>⌨️ Easter egg: ver a mesma ficha em C#</b></summary>
+<br/>
 
-<!-- GRÁFICO DE ATIVIDADE -->
-## 📈 Atividade
+```csharp
+var diogo = new Desenvolvedor
+{
+    Nome      = "Diogo Machado",
+    Cargo     = "Dev Fullstack @ Cervantes Tecnologia",
+    Formacao  = "Análise e Desenvolvimento de Sistemas",
+    Local     = "Brasil 🇧🇷",
+    Foco      = ["Mobile", "Backend APIs"],
+    FalaSobre = ["Flutter", ".NET", "Boas práticas de código"],
+    Hobbies   = ["Coding", "Gaming", "Estudos"],
+    Objetivo  = "Criar soluções que impactem a vida das pessoas"
+};
+
+while (true)
+{
+    diogo.Aprender();
+    diogo.Codar();
+    diogo.Jogar();
+}
+```
+
+</details>
+
+<img width="100%" src="./assets/divider.svg" alt="" />
+
+## ⚡ Do toque na tela ao banco de dados
 
 <div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=diogomachad0&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
+  <img width="100%" src="./assets/pipeline.svg" alt="Animação: o app Flutter chama uma API ASP.NET, que consulta o banco de dados e devolve a resposta para a tela" />
 </div>
 
+<img width="100%" src="./assets/divider.svg" alt="" />
 
-<!-- SNAKE ANIMATION -->
+## 🪐 Arsenal em órbita
+
 <div align="center">
-  <img width="95%" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
+  <img width="100%" src="./assets/stack.svg" alt="Backend: C#, .NET, ASP.NET. Mobile: Flutter, Dart, Android, Kotlin. Web: JavaScript, HTML5, CSS3, Bootstrap." />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,kotlin,cs,dotnet,js,html,css,bootstrap" alt="Flutter, Dart, Android, Kotlin, C#, .NET, JavaScript, HTML, CSS, Bootstrap" />
 </div>
 
+<img width="100%" src="./assets/divider.svg" alt="" />
 
+## 📡 Radar de atividade
 
-<!-- RODAPÉ ANIMADO -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&text=Obrigado%20pela%20visita!%20%F0%9F%9A%80&fontSize=22&fontColor=ffffff&animation=twinkling&fontAlignY=70" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=diogomachad0&theme=tokyonight" alt="Resumo do perfil e gráfico de contribuições" />
+  <br/>
+  <img src="https://streak-stats.demolab.com/?user=diogomachad0&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
+</div>
+
+### 🐍 A cobrinha devorando meus commits
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diogomachad0/diogomachad0/output/snake-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/diogomachad0/diogomachad0/output/snake.svg" alt="Cobrinha percorrendo o gráfico de contribuições" />
+  </picture>
+</div>
+
+<br/>
+
+<!-- ═══════════════════════ RODAPÉ ═══════════════════════ -->
+<div align="center">
+  <img width="100%" src="./assets/footer.svg" alt="Obrigado pela visita!" />
 </div>

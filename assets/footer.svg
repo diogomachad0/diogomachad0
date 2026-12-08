@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="190" viewBox="0 0 850 190" role="img" aria-label="Obrigado pela visita!">
+<title>Obrigado pela visita!</title>
+<style>
+text{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif}
+.mono{font-family:ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace}
+
+.tw{fill:#fff;animation:tw 3s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.1}50%{opacity:.9}}
+.wv{animation:wv 8s linear infinite}
+@keyframes wv{to{transform:translateX(-425px)}}
+.rocket{animation:rocket 1.8s ease-in-out infinite alternate}
+@keyframes rocket{to{transform:translate(5px,-7px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<clipPath id="card"><rect width="850" height="190" rx="18"/></clipPath>
+<linearGradient id="txt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7dcfff"/><stop offset="1" stop-color="#bb9af7"/></linearGradient>
+</defs>
+<g clip-path="url(#card)">
+<rect width="850" height="190" fill="#0b0d17"/>
+<circle class="tw" cx="0.659" cy="2.224" r="1.305" style="animation-delay:-1.625s"/><circle class="tw" cx="632.363" cy="67.696" r="1.157" style="animation-delay:-0.83s"/><circle class="tw" cx="212.793" cy="53.46" r="1.467" style="animation-delay:-1.689s"/><circle class="tw" cx="225.734" cy="42.264" r="0.793" style="animation-delay:-1.761s"/><circle class="tw" cx="377.221" cy="76.212" r="1.458" style="animation-delay:-2.47s"/><circle class="tw" cx="281.445" cy="99.05" r="0.809" style="animation-delay:-0.453s"/><circle class="tw" cx="654.944" cy="16.595" r="0.605" style="animation-delay:-2.952s"/><circle class="tw" cx="156.346" cy="41.787" r="0.622" style="animation-delay:-1.83s"/><circle class="tw" cx="835.419" cy="69.899" r="1.372" style="animation-delay:-1.981s"/><circle class="tw" cx="536.535" cy="88.464" r="0.613" style="animation-delay:-0.674s"/><circle class="tw" cx="388.322" cy="27.248" r="1.043" style="animation-delay:-2.329s"/><circle class="tw" cx="425.288" cy="19.59" r="1.032" style="animation-delay:-2.344s"/><circle class="tw" cx="848.544" cy="20.473" r="1.383" style="animation-delay:-1.182s"/><circle class="tw" cx="458.719" cy="21.578" r="1.067" style="animation-delay:-1.937s"/><circle class="tw" cx="140.438" cy="86.797" r="0.512" style="animation-delay:-3.983s"/><circle class="tw" cx="476.558" cy="94.777" r="0.613" style="animation-delay:-2.337s"/><circle class="tw" cx="575.934" cy="90.369" r="0.848" style="animation-delay:-3.93s"/><circle class="tw" cx="704.362" cy="30.116" r="1.07" style="animation-delay:-0.12s"/><circle class="tw" cx="366.433" cy="46.793" r="0.945" style="animation-delay:-3.921s"/><circle class="tw" cx="133.463" cy="95.831" r="0.89" style="animation-delay:-1.001s"/><circle class="tw" cx="810.826" cy="41.117" r="1.071" style="animation-delay:-0.628s"/><circle class="tw" cx="812.996" cy="32.48" r="1.386" style="animation-delay:-3.263s"/><circle class="tw" cx="804.381" cy="96.865" r="0.586" style="animation-delay:-1.303s"/><circle class="tw" cx="637.933" cy="81.41" r="1.02" style="animation-delay:-3.009s"/><circle class="tw" cx="676.597" cy="30.955" r="1.162" style="animation-delay:-0.496s"/><circle class="tw" cx="164.13" cy="32.382" r="0.934" style="animation-delay:-2.618s"/><circle class="tw" cx="185.536" cy="59.383" r="0.938" style="animation-delay:-1.089s"/><circle class="tw" cx="773.954" cy="34.953" r="1.081" style="animation-delay:-0.324s"/><circle class="tw" cx="768.231" cy="18.301" r="1.36" style="animation-delay:-1.448s"/><circle class="tw" cx="694.437" cy="6.24" r="1.256" style="animation-delay:-3.649s"/>
+<text x="410" y="52" text-anchor="middle" font-size="28" font-weight="800" textLength="290" lengthAdjust="spacingAndGlyphs" fill="url(#txt)">Obrigado pela visita!</text>
+<text class="rocket" x="566" y="52" font-size="28">🚀</text>
+<text class="mono" x="425" y="84" text-anchor="middle" font-size="15" fill="#9aa5ce">while (true) { aprender(); codar(); jogar(); }</text>
+<path class="wv" d="M0,132 q106.25,-34 212.5,0 t212.5,0 q106.25,-34 212.5,0 t212.5,0 q106.25,-34 212.5,0 t212.5,0 q106.25,-34 212.5,0 t212.5,0 V190 H0 Z" fill="#3d59a1" fill-opacity="0.55" style="animation-duration:11s;animation-direction:normal"/>
+<path class="wv" d="M0,148 q106.25,28 212.5,0 t212.5,0 q106.25,28 212.5,0 t212.5,0 q106.25,28 212.5,0 t212.5,0 q106.25,28 212.5,0 t212.5,0 V190 H0 Z" fill="#7aa2f7" fill-opacity="0.4" style="animation-duration:8s;animation-direction:reverse"/>
+<path class="wv" d="M0,164 q106.25,-22 212.5,0 t212.5,0 q106.25,-22 212.5,0 t212.5,0 q106.25,-22 212.5,0 t212.5,0 q106.25,-22 212.5,0 t212.5,0 V190 H0 Z" fill="#bb9af7" fill-opacity="0.6" style="animation-duration:6s;animation-direction:normal"/>
+</g>
+</svg>

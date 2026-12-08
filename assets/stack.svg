@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="350" viewBox="0 0 850 350" role="img" aria-label="Tecnologias em órbita. Backend: C#, .NET, ASP.NET. Mobile: Flutter, Dart, Android, Kotlin. Web: JavaScript, HTML5, CSS3, Bootstrap.">
+<title>Tecnologias em órbita. Backend: C#, .NET, ASP.NET. Mobile: Flutter, Dart, Android, Kotlin. Web: JavaScript, HTML5, CSS3, Bootstrap.</title>
+<style>
+text{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif}
+.mono{font-family:ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace}
+
+.tw{fill:#fff;animation:tw 3s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.1}50%{opacity:.8}}
+.ring{animation:ring 2s linear infinite}
+@keyframes ring{to{stroke-dashoffset:-20}}
+.ping{transform-origin:425px 175px;animation:ping 2.4s ease-out infinite}
+@keyframes ping{from{transform:scale(1);opacity:.9}to{transform:scale(1.9);opacity:0}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<radialGradient id="neb"><stop offset="0" stop-color="#7aa2f7" stop-opacity=".30"/><stop offset="1" stop-color="#7aa2f7" stop-opacity="0"/></radialGradient>
+<linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7dcfff"/><stop offset="1" stop-color="#bb9af7"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="849" height="349" rx="18" fill="#0b0d17" stroke="#2f3549"/>
+<ellipse cx="425" cy="175" rx="260" ry="150" fill="url(#neb)"/>
+<circle class="tw" cx="10.136" cy="261.557" r="1.368" style="animation-delay:-2.527s"/><circle class="tw" cx="166.133" cy="207.387" r="1.488" style="animation-delay:-1.025s"/><circle class="tw" cx="230.136" cy="217.422" r="0.554" style="animation-delay:-3.631s"/><circle class="tw" cx="383.726" cy="249.585" r="0.623" style="animation-delay:-0.495s"/><circle class="tw" cx="88.134" cy="63.348" r="0.552" style="animation-delay:-1.615s"/><circle class="tw" cx="646.781" cy="149.335" r="0.869" style="animation-delay:-2.157s"/><circle class="tw" cx="648.689" cy="31.616" r="1.431" style="animation-delay:-2.929s"/><circle class="tw" cx="620.869" cy="249.251" r="0.617" style="animation-delay:-0.025s"/><circle class="tw" cx="434.556" cy="338.929" r="0.958" style="animation-delay:-3.572s"/><circle class="tw" cx="246.89" cy="301.925" r="1.312" style="animation-delay:-2.688s"/><circle class="tw" cx="165.888" cy="219.073" r="0.676" style="animation-delay:-3.282s"/><circle class="tw" cx="575.969" cy="183.713" r="0.764" style="animation-delay:-2.315s"/><circle class="tw" cx="613.335" cy="64.331" r="0.596" style="animation-delay:-0.129s"/><circle class="tw" cx="834.408" cy="265.104" r="1.045" style="animation-delay:-1.987s"/><circle class="tw" cx="189.998" cy="290.758" r="0.593" style="animation-delay:-1.087s"/><circle class="tw" cx="838.103" cy="206.344" r="1.342" style="animation-delay:-2.799s"/><circle class="tw" cx="607.172" cy="133.258" r="1.089" style="animation-delay:-3.622s"/><circle class="tw" cx="759.531" cy="191.081" r="1.015" style="animation-delay:-0.268s"/><circle class="tw" cx="689.536" cy="72.755" r="0.625" style="animation-delay:-3.013s"/><circle class="tw" cx="641.281" cy="27.082" r="1.492" style="animation-delay:-0.697s"/><circle class="tw" cx="328.856" cy="218.782" r="0.833" style="animation-delay:-1.83s"/><circle class="tw" cx="203.548" cy="82.736" r="0.961" style="animation-delay:-0.935s"/><circle class="tw" cx="830.551" cy="227.805" r="1.397" style="animation-delay:-1.731s"/><circle class="tw" cx="318.196" cy="266.987" r="0.913" style="animation-delay:-3.062s"/><circle class="tw" cx="552.568" cy="231.669" r="1.156" style="animation-delay:-2.893s"/><circle class="tw" cx="245.208" cy="282.667" r="0.531" style="animation-delay:-2.98s"/><circle class="tw" cx="199.339" cy="11.568" r="1.351" style="animation-delay:-2.777s"/><circle class="tw" cx="195.461" cy="164.467" r="0.563" style="animation-delay:-2.857s"/><circle class="tw" cx="546.396" cy="242.811" r="0.622" style="animation-delay:-2.731s"/><circle class="tw" cx="304.748" cy="164.368" r="0.509" style="animation-delay:-2.956s"/><circle class="tw" cx="765.962" cy="262.896" r="0.563" style="animation-delay:-2.801s"/><circle class="tw" cx="478.454" cy="309.05" r="1.196" style="animation-delay:-0.153s"/><circle class="tw" cx="673.016" cy="230.549" r="1.127" style="animation-delay:-2.773s"/><circle class="tw" cx="140.34" cy="111.729" r="0.602" style="animation-delay:-0.569s"/><circle class="tw" cx="420.486" cy="42.404" r="0.831" style="animation-delay:-3.028s"/><circle class="tw" cx="335.593" cy="30.983" r="1.179" style="animation-delay:-0.445s"/><circle class="tw" cx="549.008" cy="202.753" r="1.478" style="animation-delay:-3.451s"/><circle class="tw" cx="254.563" cy="95.406" r="1.245" style="animation-delay:-0.732s"/><circle class="tw" cx="546.717" cy="74.317" r="1.204" style="animation-delay:-0.859s"/><circle class="tw" cx="558.593" cy="233.188" r="0.554" style="animation-delay:-3.458s"/><circle class="tw" cx="179.882" cy="11.672" r="0.676" style="animation-delay:-1.073s"/><circle class="tw" cx="504.579" cy="318.597" r="1.456" style="animation-delay:-3.93s"/><circle class="tw" cx="754.695" cy="213.469" r="1.255" style="animation-delay:-2.394s"/><circle class="tw" cx="786.586" cy="144.036" r="0.992" style="animation-delay:-2.688s"/><circle class="tw" cx="270.79" cy="286.308" r="0.946" style="animation-delay:-2.246s"/>
+<ellipse class="ring" cx="425" cy="175" rx="140" ry="55" fill="none" stroke="#bb9af7" stroke-opacity=".3" stroke-dasharray="3 7"/>
+<ellipse class="ring" cx="425" cy="175" rx="255" ry="102" fill="none" stroke="#7dcfff" stroke-opacity=".3" stroke-dasharray="3 7"/>
+<ellipse class="ring" cx="425" cy="175" rx="368" ry="149" fill="none" stroke="#ff9e64" stroke-opacity=".3" stroke-dasharray="3 7"/>
+<circle class="ping" cx="425" cy="175" r="32" fill="none" stroke="#7dcfff" stroke-width="2"/>
+<circle class="ping" cx="425" cy="175" r="32" fill="none" stroke="#bb9af7" stroke-width="2" style="animation-delay:-1.2s"/>
+<circle cx="425" cy="175" r="32" fill="url(#core)"/>
+<text class="mono" x="425" y="182" text-anchor="middle" font-size="21" font-weight="800" fill="#0b0d17">&lt;/&gt;</text>
+<circle cx="26" cy="28" r="5" fill="#bb9af7"/><text x="38" y="32.5" font-size="12.5" fill="#9aa5ce">Backend</text><circle cx="26" cy="49" r="5" fill="#7dcfff"/><text x="38" y="53.5" font-size="12.5" fill="#9aa5ce">Mobile</text><circle cx="26" cy="70" r="5" fill="#ff9e64"/><text x="38" y="74.5" font-size="12.5" fill="#9aa5ce">Web</text>
+<g><animateMotion dur="20s" begin="-0s" repeatCount="indefinite" path="M565,175 A140,55 0 1 1 285,175 A140,55 0 1 1 565,175"/>
+<rect x="-28.4" y="-15" width="56.8" height="30" rx="15" fill="#161a2b" stroke="#bb9af7" stroke-width="1.6"/>
+<circle cx="-13.4" cy="0" r="4.5" fill="#bb9af7"/>
+<text x="8" y="5" text-anchor="middle" font-size="14" font-weight="700" fill="#e4e9ff">C#</text></g>
+<g><animateMotion dur="20s" begin="-6.667s" repeatCount="indefinite" path="M565,175 A140,55 0 1 1 285,175 A140,55 0 1 1 565,175"/>
+<rect x="-36.8" y="-15" width="73.6" height="30" rx="15" fill="#161a2b" stroke="#bb9af7" stroke-width="1.6"/>
+<circle cx="-21.8" cy="0" r="4.5" fill="#bb9af7"/>
+<text x="8" y="5" text-anchor="middle" font-size="14" font-weight="700" fill="#e4e9ff">.NET</text></g>
+<g><animateMotion dur="20s" begin="-13.333s" repeatCount="indefinite" path="M565,175 A140,55 0 1 1 285,175 A140,55 0 1 1 565,175"/>
+<rect x="-49.4" y="-15" width="98.8" height="30" rx="15" fill="#161a2b" stroke="#bb9af7" stroke-width="1.6"/>
+<circle cx="-34.4" cy="0" r="4.5" fill="#bb9af7"/>
+<text x="8" y="5" text-anchor="middle" font-size="14" font-weight="700" fill="#e4e9ff">ASP.NET</text></g>
+<g><animateMotion dur="30s" begin="-0s" repeatCount="indefinite" path="M680,175 A255,102 0 1 0 170,175 A255,102 0 1 0 680,175"/>
+<rect x="-49.4" y="-15" width="98.8" height="30" rx="15" fill="#161a2b" stroke="#7dcfff" stroke-width="1.6"/>
+<circle cx="-34.4" cy="0" r="4.5" fill="#7dcfff"/>
+<text x="8" y="5" text-anchor="middle" font-size="14" font-weight="700" fill="#e4e9ff">Flutter</text></g>
+<g><animateMotion dur="30s" begin="-7.5s" repeatCount="indefinite" path="M680,175 A255,102 0 1 0 170,175 A255,102 0 1 0 680,175"/>
+<rect x="-36.8" y="-15" width="73.6" height="30" rx="15" fill="#161a2b" stroke="#7dcfff" stroke-width="1.6"/>
+<circle cx="-21.8" cy="0" r="4.5" fill="#7dcfff"/>
+<text x="8" y="5" text-anchor="middle" font-size="14" font-weight="700" fill="#e4e9ff">Dart</text></g>
+<g><animateMotion dur="30s" begin="-15s" repeatCount="indefinite" path="M680,175 A255,102 0 1 0 170,175 A255,102 0 1 0 680,175"/>
+<rect x="-49.4" y="-15" width="98.8" height="30" rx="15" fill="#161a2b" stroke="#7dcfff" stroke-width="1.6"/>
+<circle cx="-34.4" cy="0" r="4.5" fill="#7dcfff"/>
+<text x="8" y="5" text-anchor="middle" font-size="14" font-weight="700" fill="#e4e9ff">Android</text></g>
+<g><animateMotion dur="30s" begin="-22.5s" repeatCount="indefinite" path="M680,175 A255,102 0 1 0 170,175 A255,102 0 1 0 680,175"/>
+<rect x="-45.2" y="-15" width="90.4" height="30" rx="15" fill="#161a2b" stroke="#7dcfff" stroke-width="1.6"/>
+<circle cx="-30.2" cy="0" r="4.5" fill="#7dcfff"/>
+<text x="8" y="5" text-anchor="middle" font-size="14" font-weight="700" fill="#e4e9ff">Kotlin</text></g>
+<g><animateMotion dur="44s" begin="-0s" repeatCount="indefinite" path="M793,175 A368,149 0 1 1 57,175 A368,149 0 1 1 793,175"/>
+<rect x="-62" y="-15" width="124" height="30" rx="15" fill="#161a2b" stroke="#ff9e64" stroke-width="1.6"/>
+<circle cx="-47" cy="0" r="4.5" fill="#ff9e64"/>
+<text x="8" y="5" text-anchor="middle" font-size="14" font-weight="700" fill="#e4e9ff">JavaScript</text></g>
+<g><animateMotion dur="44s" begin="-11s" repeatCount="indefinite" path="M793,175 A368,149 0 1 1 57,175 A368,149 0 1 1 793,175"/>
+<rect x="-41" y="-15" width="82" height="30" rx="15" fill="#161a2b" stroke="#ff9e64" stroke-width="1.6"/>
+<circle cx="-26" cy="0" r="4.5" fill="#ff9e64"/>
+<text x="8" y="5" text-anchor="middle" font-size="14" font-weight="700" fill="#e4e9ff">HTML5</text></g>
+<g><animateMotion dur="44s" begin="-22s" repeatCount="indefinite" path="M793,175 A368,149 0 1 1 57,175 A368,149 0 1 1 793,175"/>
+<rect x="-36.8" y="-15" width="73.6" height="30" rx="15" fill="#161a2b" stroke="#ff9e64" stroke-width="1.6"/>
+<circle cx="-21.8" cy="0" r="4.5" fill="#ff9e64"/>
+<text x="8" y="5" text-anchor="middle" font-size="14" font-weight="700" fill="#e4e9ff">CSS3</text></g>
+<g><animateMotion dur="44s" begin="-33s" repeatCount="indefinite" path="M793,175 A368,149 0 1 1 57,175 A368,149 0 1 1 793,175"/>
+<rect x="-57.8" y="-15" width="115.6" height="30" rx="15" fill="#161a2b" stroke="#ff9e64" stroke-width="1.6"/>
+<circle cx="-42.8" cy="0" r="4.5" fill="#ff9e64"/>
+<text x="8" y="5" text-anchor="middle" font-size="14" font-weight="700" fill="#e4e9ff">Bootstrap</text></g>
+</svg>

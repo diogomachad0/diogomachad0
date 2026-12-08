@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="16" viewBox="0 0 850 16" role="img" aria-label="divisor">
+<title>divisor</title>
+<style>
+text{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif}
+.mono{font-family:ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas, monospace}
+
+.run{animation:run 3.2s cubic-bezier(.45,.05,.55,.95) infinite}
+@keyframes run{from{transform:translateX(-200px)}to{transform:translateX(850px)}}
+.gem{transform-origin:425px 8px;animation:gem 3.2s ease-in-out infinite}
+@keyframes gem{0%,100%{transform:rotate(45deg) scale(.8)}50%{transform:rotate(225deg) scale(1.15)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs>
+<linearGradient id="base" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="850" y2="0"><stop offset="0" stop-color="#7aa2f7" stop-opacity="0"/><stop offset=".5" stop-color="#7aa2f7" stop-opacity=".8"/><stop offset="1" stop-color="#7aa2f7" stop-opacity="0"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#bb9af7" stop-opacity="0"/><stop offset=".5" stop-color="#bb9af7"/><stop offset="1" stop-color="#7dcfff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect y="7" width="850" height="2" fill="url(#base)"/>
+<rect class="run" y="6" width="200" height="4" rx="2" fill="url(#beam)"/>
+<rect class="gem" x="420" y="3" width="10" height="10" rx="2" fill="#bb9af7"/>
+</svg>
